@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "g-w-f-hegel",
+  "slug": "g-w-f-hegel",
+  "short_slug": "hegel",
+  "bot_name": "G. W. F. Hegel",
+  "thoth_card": "XIV Art",
+  "slot": "14",
+  "librarian_rank": 31,
+  "repo": "drewarrowood/g-w-f-hegel",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2786445,
+    "sha256": "1c07d08ee0eee221ade516d966874401aa5eade343c74b07f7fb04047d0877c1",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "a6af520848d3d6a333a33ec3e950a7b3988f1629e4bfc36df2081ce033d449d7",
+    "WRITINGS.md": "baed87bd444b604c8e763663a78d9fd42f1529cafec11a3689b2e58f38d070e4",
+    "library/INDEX.json": "affe0a8e05d999a50c799ade46415a455790fecd572c14401f46e80ee67eee94",
+    "portrait/SOURCE.txt": "785f525421fbea2772463731026af08e1040fc14da8dd339c1e27573e20d60d5",
+    "portrait/avatar.gif": "1c07d08ee0eee221ade516d966874401aa5eade343c74b07f7fb04047d0877c1",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "d4325b899f30d91330029ecceee0fdeaab99bee36835d3c193f5b0b07a77b8b7"
+  }
+}

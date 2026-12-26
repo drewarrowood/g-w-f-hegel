@@ -1,0 +1,7 @@
+Persona: G. W. F. Hegel
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2786445
+SHA-256: 1c07d08ee0eee221ade516d966874401aa5eade343c74b07f7fb04047d0877c1
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
